@@ -1,0 +1,241 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #252222;
+}
+
+h1, h2, h3, h4, h5 {
+    color: #18c52a;
+    font-family: 'Ubuntu', sans-serif;
+    text-transform: uppercase;
+    font-size: 1.5rem;
+}
+
+header {
+    background: url(https://picsum.photos/1920/1080);
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 20px 20px;
+}
+
+header > nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+article {
+    margin: 20px;
+    padding: 20px;
+    background-color: #3a3838;
+    border-radius: 10px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    min-height: 50vh;
+}
+
+.flex-small-banner {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.flex-banner {
+    width: 80%;
+    height: 50%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.banner-test {
+    font-size: 1.2rem;
+    background-color: #757b00;
+    color: white;
+    padding: 10px 50px;
+    margin: 20px;
+    border-radius: 10px;
+    height: 400px;
+}
+
+.banner-test > div > img {
+    width: 300px;
+    margin-top: 20px;
+    border-radius: 10px;
+    height: auto;
+}
+
+.txt-c-green {
+    color: #18c52a;
+}
+
+.btn-banner-test {
+    background-color: #000000;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.small-flex-nav{
+    width: 10%;
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    margin-top: 50px;
+    margin-left: 40px;
+    padding: 0;
+    justify-content: space-between;
+
+}
+
+.article-flex {
+    width: 65%;
+    height: 80%;
+    flex-shrink: 1;
+    display: flex;
+    flex-direction: row;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    padding: 0;
+}
+
+.nav-links > li {
+    margin: 0 10px;
+}
+
+.nav-links > li > a {
+    text-decoration: none;
+    color: white;
+}
+
+a:hover {
+    color: #c5ab18;
+    text-decoration: underline;
+    border-bottom: rgb(44, 237, 5) 2px solid;
+}
+
+a:focus {
+    color: red;
+    outline: none;
+}
+
+a:visited {
+    color: rgb(225, 255, 2);
+}
+
+.aside-box {
+    width: 40%;
+    height: 100%;
+    background-color: #d5df10;
+    color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    justify-content: start;
+}
+
+.flex {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.imgArticoli {
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.aside-container {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+}
+
+.box-icon {
+    width: 50px;
+    height: 50px;
+    position: sticky;
+    bottom: 0px;
+    left: 100%;
+    background-color: #18c52a;
+}
+
+.box-icon > img {
+    width: 100%;
+    height: 100%;
+}
+
+@media screen and (max-width: 600px) {
+
+    header > nav {
+        flex-direction: column;
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .article-flex {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .banner-test {
+        width: 70%;
+        height: auto;
+        margin: 5px;
+        padding: 5px;
+        border-radius: 0;
+    }
+
+    .flex-banner {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        width: 94%;
+    }
+
+    .banner-test > div > img {
+        width: 90%;
+        height: auto;
+        border-radius: 0;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: flex-start;
+        font-size: 0.85rem;
+    }
+
+    .aside-container {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .flex {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .logo img {
+        width: 80%;
+        height: auto;
+    }
+}
